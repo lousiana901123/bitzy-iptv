@@ -1,0 +1,6 @@
+{
+  "name": "Aura Stream",
+  "description": "Stream your favorite live TV and IPTV M3U playlists with ease on mobile, tablet, and TV environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
